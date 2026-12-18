@@ -1,0 +1,15 @@
+{
+  "name": "online-pong",
+  "version": "2.0.0",
+  "description": "Modifier-driven Pong with host rooms, matchmaking, and local bots",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --max-old-space-size=384 server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
